@@ -22,7 +22,7 @@ A tournament platform for BGMI, Free Fire, Valorant, CODM, EA FC and CS2. Player
 
 Import a WhatsApp export and it works out how you write, stores facts you want it to remember, and helps draft replies in your voice. You bring your own AI key, and there's vector search over the chat history.
 
-### Moti AI · [site](https://moti-ai-flax.vercel.app) · [code](https://github.com/waraadil/Moti-AI)
+### Moti AI · [site](https://moti-ai-flax.vercel.app) · [code](https://github.com/waraadil/Moti-Ai)
 
 A local-first version of the same idea. It reads the export you give it, confirms which person is you before storing anything, then builds notes about each contact with sources you can edit or delete. No WhatsApp connection and no auto-sending, on purpose.
 
